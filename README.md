@@ -1,3 +1,8 @@
+> ⚠️ **Retired — superseded by  [**Cecilia v2.0.0**](https://github.com/Gian77/Cecilia)
+>
+> This workflow is no longer developed or maintained. Cecilia has been rewritten in nextflow, see the new [**Documentation**](https://github.com/Gian77/Cecilia), and can now be run easily locally or on an HPC node, either calling nextflow using the command line or prompting an Agentinc AI bot.
+>
+
 # **Hi, I am Cecilia!**
 
 ## *Cecilia v.1.0* - usear**C**h bas**E**d ampli**C**on p**I**pe**L**ine for **I**llumina d**A**ta<br> 
